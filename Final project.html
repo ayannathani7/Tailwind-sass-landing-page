@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-900 text-gray-100 font-sans px-4 sm:px-8 max-w-4xl mx-auto">
+
+    <!-- 1. HERO SECTION -->
+    <section class="min-h-screen flex flex-col justify-center items-center text-center">
+        <h1
+            class="text-5xl font-black mb-4 bg-gradient-to-r from-emerald-400 to-cyan-500 bg-clip-text text-transparent">
+            Your Name</h1>
+        <p class="text-gray-400 max-w-md mb-8">Frontend Intern specializing in clean, responsive web user interfaces.
+        </p>
+        <div class="flex gap-4">
+            <a href="#projects"
+                class="bg-emerald-500 hover:bg-emerald-600 text-gray-900 px-6 py-2.5 rounded font-medium transition-colors">My
+                Projects</a>
+            <a href="#contact"
+                class="border border-gray-700 hover:border-gray-500 px-6 py-2.5 rounded transition-colors">Contact
+                Me</a>
+        </div>
+    </section>
+
+    <!-- 2. ABOUT ME -->
+    <section id="about" class="py-16 border-t border-gray-800">
+        <h2 class="text-2xl font-bold mb-4 text-emerald-400">About Me</h2>
+        <p class="text-gray-400 max-w-2xl leading-relaxed">I build clean interfaces with semantic structures. This
+            project wraps up my development internship, showcasing my grasp of design patterns and custom styling
+            workflows.</p>
+    </section>
+
+    <!-- 3. SKILLS -->
+    <section id="skills" class="py-16 border-t border-gray-800">
+        <h2 class="text-2xl font-bold mb-6 text-emerald-400">Skills</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="p-4 bg-gray-800/50 border border-gray-800 rounded font-medium text-center">HTML5</div>
+            <div class="p-4 bg-gray-800/50 border border-gray-800 rounded font-medium text-center">Tailwind CSS</div>
+            <div class="p-4 bg-gray-800/50 border border-gray-800 rounded font-medium text-center">JavaScript</div>
+            <div class="p-4 bg-gray-800/50 border border-gray-800 rounded font-medium text-center">Responsive Design
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PROJECTS -->
+    <section id="projects" class="py-16 border-t border-gray-800">
+        <h2 class="text-2xl font-bold mb-6 text-emerald-400">Projects</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+            <div class="p-6 bg-gray-800/40 border border-gray-800 rounded-lg">
+                <h3 class="text-xl font-semibold mb-2">E-Commerce Page</h3>
+                <p class="text-gray-400 text-sm mb-4">A responsive product catalog landing page complete with working
+                    layout filters.</p>
+                <a href="#" class="text-emerald-400 text-sm hover:underline">View Repository →</a>
+            </div>
+            <div class="p-6 bg-gray-800/40 border border-gray-800 rounded-lg">
+                <h3 class="text-xl font-semibold mb-2">Dashboard UI</h3>
+                <p class="text-gray-400 text-sm mb-4">An administrator metrics layout using Tailwind's robust CSS grid
+                    architecture.</p>
+                <a href="#" class="text-emerald-400 text-sm hover:underline">View Repository →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CONTACT & FOOTER -->
+    <section id="contact" class="py-16 border-t border-gray-800 mb-8">
+        <h2 class="text-2xl font-bold mb-6 text-emerald-400">Get In Touch</h2>
+        <form class="space-y-4 max-w-md">
+            <input type="text" placeholder="Name" required
+                class="w-full bg-gray-800 border border-gray-700 rounded p-3 text-sm focus:outline-none focus:border-emerald-500">
+            <input type="email" placeholder="Email" required
+                class="w-full bg-gray-800 border border-gray-700 rounded p-3 text-sm focus:outline-none focus:border-emerald-500">
+            <textarea placeholder="Message" rows="4" required
+                class="w-full bg-gray-800 border border-gray-700 rounded p-3 text-sm focus:outline-none focus:border-emerald-500"></textarea>
+            <button
+                class="bg-emerald-500 text-gray-900 font-semibold px-6 py-2.5 rounded w-full text-sm hover:bg-emerald-600">Send</button>
+        </form>
+    </section>
+
+    <footer class="text-center py-8 text-xs text-gray-600 border-t border-gray-800">
+        © 2026 Personal Portfolio. Final Project Submission.
+    </footer>
+
+</body>
+
+</html>
